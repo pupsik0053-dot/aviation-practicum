@@ -1,0 +1,10 @@
+﻿feature,type,meaning,available_before_departure
+Distance,numeric,"Расстояние по маршруту, мили",True
+CRSElapsedTime,numeric,"Плановая продолжительность, мин",True
+DepartureHourSin,numeric,Синус циклического кодирования планового времени отправления,True
+DepartureHourCos,numeric,Косинус циклического кодирования планового времени отправления,True
+UniqueCarrier,categorical,Перевозчик,True
+Origin,categorical,Аэропорт отправления,True
+Dest,categorical,Аэропорт назначения,True
+Month,categorical,Месяц (календарь),True
+DayOfWeek,categorical,День недели (календарь),True

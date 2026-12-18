@@ -1,0 +1,2 @@
+﻿standardization_performed,selected_carriers,min_cell_size,max_cell_n,reason
+False,"WN, AA",100,15,Нет общих ячеек «маршрут–месяц» с числом рейсов >= MIN_CELL_SIZE у каждого перевозчика; стандартизованное сравнение не выполняется. Максимальное число рейсов одной ячейки — 15

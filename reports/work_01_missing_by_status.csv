@@ -1,0 +1,4 @@
+Cancelled,Diverted,DepTime,ArrTime,ActualElapsedTime,AirTime,ArrDelay,DepDelay,TaxiIn,TaxiOut,CancellationCode
+0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+0,1,0.0,84.8,100.0,100.0,100.0,0.0,84.8,0.0,100.0
+1,0,99.15,100.0,100.0,100.0,100.0,99.15,100.0,99.65,0.0

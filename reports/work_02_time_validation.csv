@@ -1,0 +1,5 @@
+column,missing,invalid,value_2400
+CRSDepTime,0,0,0
+CRSArrTime,0,0,5
+DepTime,1399,0,3
+ArrTime,1556,0,29

@@ -1,0 +1,2 @@
+﻿n_rows,n_columns,memory_mb,cancelled_share_percent,diverted_share_percent,n_carriers,n_tails,n_airports,n_routes,key_duplicates
+70000,31,16.44,2.02,0.24,20,5120,300,4630,0
