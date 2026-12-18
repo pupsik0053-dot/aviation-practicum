@@ -1,0 +1,12 @@
+﻿metric,work_06,work_07,delta_07_minus_06
+test_threshold,0.27,0.26,-0.01
+test_precision,0.2935,0.2958,0.0023
+test_recall,0.5475,0.5424,-0.0051
+test_f1,0.3821,0.3828,0.0006
+test_roc_auc,0.5956,0.5958,0.0002
+test_average_precision,0.3096,0.3097,0.0001
+test_brier_score,0.1811,0.1803,-0.0007
+test_predicted_positive_percent,44.5453,43.789,-0.7563
+valid_average_precision,0.2236,0.2239,0.0003
+valid_roc_auc,0.6277,0.6277,-0.0
+valid_brier_score,0.1345,0.1313,-0.0031

@@ -1,0 +1,45 @@
+{
+  "work": "work_07 (independent solution of work_06 task)",
+  "task": "conditional_arrival_delay_ge_15",
+  "target": "1 if ArrDelay >= 15 else 0",
+  "prediction_moment": "before departure, scheduled info only",
+  "model_name": "logistic",
+  "threshold": 0.26,
+  "model_selection_metric": "validation_average_precision",
+  "threshold_selection_metric": "validation_f1_tie_smaller_threshold",
+  "numeric_features": [
+    "Distance",
+    "CRSElapsedTime",
+    "DepartureHourSin",
+    "DepartureHourCos"
+  ],
+  "categorical_features": [
+    "UniqueCarrier",
+    "Origin",
+    "Dest",
+    "Month",
+    "DayOfWeek"
+  ],
+  "train_period": [
+    "2008-01-01",
+    "2008-08-31"
+  ],
+  "validation_period": [
+    "2008-09-01",
+    "2008-10-31"
+  ],
+  "test_period": [
+    "2008-11-01",
+    "2008-12-31"
+  ],
+  "rows": {
+    "train": 47072,
+    "valid": 10767,
+    "test": 10578
+  },
+  "random_state": 2024,
+  "python": "3.15.2",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0"
+}

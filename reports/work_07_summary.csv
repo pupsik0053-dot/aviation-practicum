@@ -1,0 +1,2 @@
+﻿best_model,threshold,test_precision,test_recall,test_f1,test_roc_auc,test_average_precision,test_brier,best_tree_depth_by_valid_AP
+logistic,0.26,0.2957685664939551,0.5423594615993665,0.3827884884045823,0.5957535176145239,0.30972807421226195,0.18033456141103008,10
